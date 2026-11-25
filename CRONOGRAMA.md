@@ -54,6 +54,8 @@ __________
   - [ ] **Sistemas Digitas de Gustavo: 4° Bimestre**;
     - Exercícios realizados terão atualizações commitadas em PDF;
       - [x] Flip-Flops e SRAM;
+      - [ ] Revisão p/ Prova;
+      - [ ] Simulado p/ Prova;
 
   <br>
 
@@ -173,6 +175,13 @@ __________
       - Dia 18: Realizei a Simulação para prova de POO;
       - Dia 19: Lista 3 de Álgebra Linear de Guilherme e treinar para apresentação de Nelson (NekoPay);
       - Dia 20: Feriado!;
+     
+    - **Semana 23 a 27**:
+      - Dia 23: Estudos para Prova Teórica POO Marcelo;
+      - Dia 24: Estudos para Prova Teórica POO Marcelo;
+      - Dia 25: Lista 3 Álgebra Linear do Guilherme ;
+      - Dia 26: ;
+      - Dia 27: ;
 __________
 
 ## **CURSOS E ATIVIDADES JÁ CONCLUÍDAS:**
