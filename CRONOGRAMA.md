@@ -179,8 +179,8 @@ __________
     - **Semana 23 a 27**:
       - Dia 23: Estudos para Prova Teórica POO Marcelo;
       - Dia 24: Estudos para Prova Teórica POO Marcelo;
-      - Dia 25: Lista 3 Álgebra Linear do Guilherme ;
-      - Dia 26: ;
+      - Dia 25: Lista 3 Álgebra Linear do Guilherme;
+      - Dia 26: Lista 3 Álgebra Linear do Guilherme;
       - Dia 27: ;
 __________
 
